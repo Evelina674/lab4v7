@@ -1,0 +1,9 @@
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\bin\Debug\lab4v7.exe.config
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\bin\Debug\lab4v7.exe
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\bin\Debug\lab4v7.pdb
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.TemperatureSensor.resources
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.csproj.GenerateResource.cache
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.exe
+C:\Users\admin\Desktop\OOP-Малецька\lab4v7\lab4v7\lab4v7\obj\Debug\lab4v7.pdb
